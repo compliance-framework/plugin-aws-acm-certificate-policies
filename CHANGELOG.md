@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/compliance-framework/plugin-aws-acm-certificate-policies/compare/v0.1.2...v0.1.3) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** bump opa to v1.22.0 ([#14](https://github.com/compliance-framework/plugin-aws-acm-certificate-policies/issues/14)) ([5f67d89](https://github.com/compliance-framework/plugin-aws-acm-certificate-policies/commit/5f67d89ce2845fd4a652b3a60d5e199dd41ba002))
+
 ## [0.1.2](https://github.com/compliance-framework/plugin-aws-acm-certificate-policies/compare/v0.1.1...v0.1.2) (2026-10-28)
 
 
