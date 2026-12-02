@@ -1,6 +1,6 @@
 # plugin-aws-acm-certificate-policies
 
-OPA policy bundle for the CCF [`plugin-aws-acm`](https://github.com/container-solutions/plugin-aws-acm) plugin. Evaluates AWS Certificate Manager certificates for SOC2 compliance.
+OPA policy bundle for the CCF [`plugin-aws-acm`](https://github.com/compliance-framework/plugin-aws-acm) plugin. Evaluates AWS Certificate Manager certificates for SOC2 compliance.
 
 ## Policies
 
